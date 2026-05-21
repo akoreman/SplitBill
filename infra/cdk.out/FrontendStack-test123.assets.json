@@ -1,0 +1,34 @@
+{
+  "version": "53.0.0",
+  "files": {
+    "faa95a81ae7d7373f3e1f242268f904eb748d8d0fdd306e8a6fe515a1905a7d6": {
+      "displayName": "FrontendStack-test123/Custom::S3AutoDeleteObjectsCustomResourceProvider Code",
+      "source": {
+        "path": "/tmp/cdk-custom-resourcetMHRs9",
+        "packaging": "zip"
+      },
+      "destinations": {
+        "current_account-current_region-e31788a2": {
+          "bucketName": "cdk-hnb659fds-assets-${AWS::AccountId}-${AWS::Region}",
+          "objectKey": "faa95a81ae7d7373f3e1f242268f904eb748d8d0fdd306e8a6fe515a1905a7d6.zip",
+          "assumeRoleArn": "arn:${AWS::Partition}:iam::${AWS::AccountId}:role/cdk-hnb659fds-file-publishing-role-${AWS::AccountId}-${AWS::Region}"
+        }
+      }
+    },
+    "36dbb1f8a67e5402a1374c1707149fd91146d1d210174d802dc89fdfa7d149c7": {
+      "displayName": "FrontendStack-test123 Template",
+      "source": {
+        "path": "FrontendStack-test123.template.json",
+        "packaging": "file"
+      },
+      "destinations": {
+        "current_account-current_region-949f432d": {
+          "bucketName": "cdk-hnb659fds-assets-${AWS::AccountId}-${AWS::Region}",
+          "objectKey": "36dbb1f8a67e5402a1374c1707149fd91146d1d210174d802dc89fdfa7d149c7.json",
+          "assumeRoleArn": "arn:${AWS::Partition}:iam::${AWS::AccountId}:role/cdk-hnb659fds-file-publishing-role-${AWS::AccountId}-${AWS::Region}"
+        }
+      }
+    }
+  },
+  "dockerImages": {}
+}
